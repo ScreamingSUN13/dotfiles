@@ -72,7 +72,7 @@ order = [ "default", "sideDefault" ]
         enabled = true
         fill = "surface_container"
         id = "g2"
-        members = [ "control-center", "brightness", "Divider", "bar", "clipboard", "widget_3", "mpvpaper", "widget", "tray" ]
+        members = [ "control-center", "brightness", "Divider", "bar", "clipboard", "keymap", "color_picker", "tray" ]
         opacity = 0.75
         padding = 6.0
 
@@ -96,19 +96,7 @@ order = [ "default", "sideDefault" ]
         enabled = true
         fill = "surface_container"
         id = "g3"
-        members = [ "volume", "widget_2", "input_volume" ]
-        opacity = 0.75
-        padding = 6.0
-
-        [[bar.default.capsule_group]]
-        accordion = true
-        accordion_direction = "start"
-        border = "outline_variant"
-        border_width = 1.0
-        enabled = true
-        fill = "surface_container"
-        id = "g2"
-        members = [ "control-center", "brightness", "Divider", "bar", "clipboard", "widget_3", "mpvpaper", "widget", "tray" ]
+        members = [ "volume", "audio-switcher", "input_volume" ]
         opacity = 0.75
         padding = 6.0
 
@@ -121,18 +109,6 @@ order = [ "default", "sideDefault" ]
         fill = "surface_container"
         id = "g1"
         members = [ "battery", "cpu", "GPU", "ram", "Storage" ]
-        opacity = 0.75
-        padding = 6.0
-
-        [[bar.default.capsule_group]]
-        accordion = true
-        accordion_direction = "start"
-        border = "outline_variant"
-        border_width = 1.0
-        enabled = true
-        fill = "surface_container"
-        id = "g3"
-        members = [ "volume", "widget_2", "input_volume" ]
         opacity = 0.75
         padding = 6.0
 
@@ -897,7 +873,6 @@ clipboard_enabled = true
 clipboard_history_max_entries = 100
 clipboard_image_action_command = ""
 clipboard_keep_from_closed_apps = true
-colorize_icons = false
 corner_radius_scale = 1.4000000208616257
 date_format = "%A, %x"
 disable_mipmaps = false
@@ -1185,7 +1160,7 @@ wallpaper_scheme = "m3-tonal-spot"
         pre_hook = ""
 
         [theme.templates.user.niri]
-        apost_hook = "niri msg action reload-config"
+        post_hook = "niri msg action reload-config"
         input_path = "~/.config/noctalia/templates/niri.kdl"
         output_path = "~/.config/niri/cfg/noctalia.kdl"
 
@@ -1977,17 +1952,14 @@ hide_passive = false
 pinned = []
 type = "tray"
 
-[widget.widget]
+[widget.color_picker]
 type = "oldirtty/color_picker:widget"
 
-[widget.widget_2]
+[widget.audio-switcher]
 type = "blackbartblues/audio-switcher:widget"
 
-[widget.widget_3]
-type = "blackbartblues/keymap:widget"
-
-[widget.widget_4]
-type = "blackbartblues/audio-switcher:widget"
+[widget.keymap]
+type = "blackbartblues/audio-switcheridget"
 
 [widget.workspaces]
 style = "focus_hint"
