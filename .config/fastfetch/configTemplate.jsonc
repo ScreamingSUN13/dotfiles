@@ -36,11 +36,13 @@
         },
 				{
             "type": "cpu",
+						"format": "{name}",
             "key": "├ ",
             "keyColor": "{{colors.primary.default.hex}}"
         },
         {
             "type": "gpu",
+						"format": "{name}",
             "key": "├󰢮 ",
             "keyColor": "{{colors.primary.default.hex}}"
         },
@@ -51,6 +53,7 @@
         },
 				{
 						"type": "board",
+						"format": "{name}",
 						"key": "├󰚗 ",
 						"keyColor": "{{colors.primary.default.hex}}"
 				},
@@ -71,11 +74,13 @@
         },
 				{
             "type": "os",
+						"format": "{name}",
             "key": "  OS",
             "keyColor": "{{colors.secondary.default.hex}}"
 				},
         {
             "type": "kernel",
+						"format": "{release}",
             "key": "│ ├ ",
             "keyColor": "{{colors.secondary.default.hex}}"
         },
@@ -97,6 +102,7 @@
         },
         {
             "type": "wm",
+						"format": "{pretty-name}",
             "key": "󰧨  WM",
             "keyColor": "{{colors.secondary.default.hex}}"
         },
@@ -107,11 +113,13 @@
         },
         {
             "type": "terminal",
+						"format": "{pretty-name}",
             "key": "│ ├󰆍 ",
             "keyColor": "{{colors.secondary.default.hex}}"
         },
         {
             "type": "lm",
+						"format": "{pretty-name}",
             "key": "│ └󰍁 ",
             "keyColor": "{{colors.secondary.default.hex}}"
         },
