@@ -2,7 +2,7 @@
 
 [include]
 files = [
-  "/home/stephenk/.config/umbriel/noctalia-shaders/3ae677854bb4fa309fd3bd9260a4a92a12a58920/animation/kzzzt-close/effect.toml",
+  "~/.config/umbriel/noctalia-shaders/3ae677854bb4fa309fd3bd9260a4a92a12a58920/animation/kzzzt-close/effect.toml",
 ]
 
 [animation]
